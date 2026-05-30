@@ -1,0 +1,17 @@
+/* Estilos base */
+
+.cuerpo_31902610589 { font-family: sans-serif; margin: 0; background-color: #fdfbf7; display: flex; flex-direction: column; min-height: 100vh; }
+.encabezado_31902610589 { background-color: #4e342e; position: sticky; top: 0; }
+.lista-menu_31902610589 { list-style: none; padding: 15px 0; display: flex; justify-content: center; gap: 30px; margin: 0; }
+.lista-menu_31902610589 a { color: #fff3e0; text-decoration: none; font-weight: bold; }
+.pie-pagina_31902610589 { background-color: #3e2723; color: #fff3e0; text-align: center; padding: 20px; margin-top: auto; }
+
+/* Estilos específicos de Acerca De */
+.contenido-principal_31902610589 { padding: 20px; max-width: 600px; margin: 0 auto; text-align: center; width: 100%; }
+.tarjeta-perfil_31902610589 { background-color: #efebe4; padding: 30px; border-radius: 10px; margin-top: 20px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+.foto-creador_31902610589 { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 3px solid #4e342e; }
+
+/* Media Query */
+@media (max-width: 600px) {
+    .lista-menu_31902610589 { flex-direction: column; text-align: center; }
+}
